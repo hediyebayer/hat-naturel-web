@@ -428,7 +428,7 @@ export const ROOMS: Room[] = [
       'Özel tasarım 95 m² 2+1 köşk; ferahlık ve yaşamsal genişlikle dikkat çeker. (Havuzsuz)',
     longDescription:
       'Sarı Köşk 2+1 evimiz özel dizayn olarak tasarlanmıştır. Odaların ferahlığı ve yaşamsal genişliğiyle öne çıkan köşkümüz, müstakil yapısı ile sizleri doğa manzarası eşliğinde ağırlar. Doğa manzaralı geniş bahçesinde ailecek unutulmaz anlar yaşayabilirsiniz. Köşkümüz havuzsuzdur; tesisin ortak sosyal alanlarından faydalanabilirsiniz.',
-    specs: { area: 95, guests: 4, extraGuests: 3, bedrooms: 2, bathrooms: 2 },
+    specs: { area: 95, guests: 4, extraGuests: 3, bedrooms: 2, bathrooms: 1 },
     amenities: SARI_KOSK_AMENITIES,
     images: [
       '01.jpg',
