@@ -124,7 +124,7 @@ describe('reservation/availability', () => {
 
   describe('pickBestForCategory()', () => {
     it('müsait odalar arasından en düşük fiyatlıyı seçer', () => {
-      // B5/B6/B7 ısıtmalı 1+1 üçgenler — override'lı kodlar (B1/B2/B9) serinlemeye gider
+      // B6/B7 ısıtmalı 1+1 üçgenler — override'lı kodlar (B1/B5/B9) serinlemeye gider
       const result = pickBestForCategory(
         [
           makeRoom({ bungalowId: 'B5', name: 'B5', capacity: 5, isAvailable: true, pricePerNight: 7000 }),
@@ -162,13 +162,13 @@ describe('reservation/availability', () => {
       const result = pickBestForCategory(
         [
           makeRoom({ bungalowId: 'B4', name: 'B4', capacity: 5, isAvailable: false, pricePerNight: 7600 }),
-          makeRoom({ bungalowId: 'B5', name: 'B5', capacity: 5, isAvailable: false, pricePerNight: 7100 }),
+          makeRoom({ bungalowId: 'B6', name: 'B6', capacity: 5, isAvailable: false, pricePerNight: 7100 }),
         ],
         'ucgen-1-1',
         2,
       );
 
-      expect(result?.bungalowId).toBe('B5');
+      expect(result?.bungalowId).toBe('B6');
       expect(result?.isAvailable).toBe(false);
     });
 
@@ -229,7 +229,7 @@ describe('reservation/availability', () => {
         pricePerNight: 6200,
         totalPrice: 12400,
       });
-      // B1 override ile serinleme 1+1'e, B2 override ile serinleme 2+1'e gider
+      // B1 ve B5 override ile serinleme 1+1'e, B2 override ile serinleme 2+1'e gider
       expect(ucgen11Serinleme).toMatchObject({
         bungalowId: 'B1',
         isAvailable: true,

@@ -520,8 +520,8 @@
       ]
     },
     "ucgen-1-1": {
-      "description": "L'une des structures les plus populaires — piscine chauffée privée (chauffée à 30-32°C en hiver), sauna et design triangulaire iconique. 4 unités.",
-      "longDescription": "Nos Bungalows Triangulaires 1+1 figurent parmi les structures les plus prisées du resort, avec 4 unités au total. L'architecture triangulaire iconique et les textures de bois chaleureuses offrent une atmosphère unique au cœur de la nature. À l'intérieur de chaque bungalow vous trouverez une piscine chauffée privée, un jacuzzi, un sauna et des chaises longues au bord de la piscine plus une balançoire double — pour profiter du spa pendant la majeure partie de l'année. L'eau est chauffée à 30-32°C en saison hivernale ; le chauffage est éteint en été. Par temps exceptionnellement froid avec risque de gel, le chauffage ne peut être mis en service. Avec un lit double en mezzanine et un canapé-lit double plus un canapé-lit simple dans le salon, jusqu'à 5 personnes peuvent loger. Idéal pour couples et petites familles.",
+      "description": "L'une des structures les plus populaires — piscine chauffée privée (chauffée à 30-32°C en hiver), sauna et design triangulaire iconique. 3 unités.",
+      "longDescription": "Nos Bungalows Triangulaires 1+1 figurent parmi les structures les plus prisées du resort, avec 3 unités au total. L'architecture triangulaire iconique et les textures de bois chaleureuses offrent une atmosphère unique au cœur de la nature. À l'intérieur de chaque bungalow vous trouverez une piscine chauffée privée, un jacuzzi, un sauna et des chaises longues au bord de la piscine plus une balançoire double — pour profiter du spa pendant la majeure partie de l'année. L'eau est chauffée à 30-32°C en saison hivernale ; le chauffage est éteint en été. Par temps exceptionnellement froid avec risque de gel, le chauffage ne peut être mis en service. Avec un lit double en mezzanine et un canapé-lit double plus un canapé-lit simple dans le salon, jusqu'à 5 personnes peuvent loger. Idéal pour couples et petites familles.",
       "bedConfig": [
         "🛏️ Lit double en mezzanine",
         "🛋️ Canapé-lit double dans le salon",
@@ -530,8 +530,8 @@
       ]
     },
     "ucgen-1-1-serinleme": {
-      "description": "Design triangulaire iconique — piscine privée rafraîchissante (non chauffée), jacuzzi et sauna. 2 unités.",
-      "longDescription": "Nos Bungalows Triangulaires 1+1 avec Piscine Rafraîchissante sont présents au resort avec 2 unités. L'architecture triangulaire iconique et les textures de bois chaleureuses offrent une atmosphère unique au cœur de la nature. La piscine privée à l'intérieur du bungalow n'est pas chauffée et est destinée à la fraîcheur — idéale lors des chaudes journées d'été. Le jacuzzi et le sauna, en revanche, sont disponibles toute l'année. Les chaises longues au bord de la piscine et une balançoire double complètent le plaisir du jardin. Avec un lit double en mezzanine et un canapé-lit double plus un canapé-lit simple dans le salon, jusqu'à 5 personnes peuvent loger. Un choix avantageux pour les couples et les petites familles.",
+      "description": "Design triangulaire iconique — piscine privée rafraîchissante (non chauffée), jacuzzi et sauna. 3 unités.",
+      "longDescription": "Nos Bungalows Triangulaires 1+1 avec Piscine Rafraîchissante sont présents au resort avec 3 unités. L'architecture triangulaire iconique et les textures de bois chaleureuses offrent une atmosphère unique au cœur de la nature. La piscine privée à l'intérieur du bungalow n'est pas chauffée et est destinée à la fraîcheur — idéale lors des chaudes journées d'été. Le jacuzzi et le sauna, en revanche, sont disponibles toute l'année. Les chaises longues au bord de la piscine et une balançoire double complètent le plaisir du jardin. Avec un lit double en mezzanine et un canapé-lit double plus un canapé-lit simple dans le salon, jusqu'à 5 personnes peuvent loger. Un choix avantageux pour les couples et les petites familles.",
       "bedConfig": [
         "🛏️ Lit double en mezzanine",
         "🛋️ Canapé-lit double dans le salon",

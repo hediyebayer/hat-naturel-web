@@ -355,7 +355,7 @@ describe('availability', () => {
 
   describe('getAvailability - pickBestForCategory logic', () => {
     it('picks available + cheapest room when multiple bungalows match', async () => {
-      // B5/B6/B7 ısıtmalı 1+1 üçgenler (B1/B2/B9 override'lı serinleme sluglarına gider)
+      // B6/B7 ısıtmalı 1+1 üçgenler (B1/B5/B2/B9 override'lı serinleme sluglarına gider)
       const mockRooms: HatoperasyonRoom[] = [
         {
           bungalowId: 'b5',
@@ -411,7 +411,7 @@ describe('availability', () => {
     });
 
     it('picks cheapest unavailable room if all are unavailable', async () => {
-      // B5/B6 ısıtmalı 1+1 üçgenler (override'lı kodlar serinleme kategorisine gider)
+      // B6 ısıtmalı 1+1 üçgen (B5 override'lı serinleme kategorisine gider)
       const mockRooms: HatoperasyonRoom[] = [
         {
           bungalowId: 'b5',
@@ -509,8 +509,8 @@ describe('availability', () => {
           totalPrice: 18000,
         },
         {
-          bungalowId: 'b5',
-          name: 'B5',
+          bungalowId: 'b7',
+          name: 'B7',
           capacity: 7, // Büyük kapasite (2+1)
           type: 'ucgen',
           features: {},
@@ -537,14 +537,14 @@ describe('availability', () => {
       const result = await getAvailability(query);
 
       // B6 (capacity 5) üçgen-1-1'e eşleşir ama guests=6 > 5 → filtrelenir
-      // B5 (capacity 7) üçgen-2-1'e eşleşir, guests=6 <= 7 → OK
+      // B7 (capacity 7) üçgen-2-1'e eşleşir, guests=6 <= 7 → OK
       const ucgen11 = result.rooms.find((r) => r.room.slug === 'ucgen-1-1');
       const ucgen21 = result.rooms.find((r) => r.room.slug === 'ucgen-2-1');
 
       // ucgen-1-1 backend'de match yok (B6 filtrelendi)
       expect(ucgen11?.isAvailable).toBe(false);
 
-      // ucgen-2-1 B5 ile eşleşti
+      // ucgen-2-1 B7 ile eşleşti
       expect(ucgen21?.isAvailable).toBe(true);
       expect(ucgen21?.pricePerNight).toBe(8500);
     });

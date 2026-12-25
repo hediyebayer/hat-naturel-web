@@ -120,7 +120,7 @@ export const CATEGORIES: CategoryMeta[] = [
     title: '1+1 Üçgen Bungalov',
     titleEn: '1+1 Triangle Bungalow',
     subtitle: 'İkonik üçgen mimari — özel ısıtmalı havuz ve sauna eşliğinde spa keyfi',
-    totalCount: 4,
+    totalCount: 3,
     hasPool: true,
     poolNote: 'Isıtmalı havuz (kışın 30-32°C) + sauna her mevsim açık',
   },
@@ -129,7 +129,7 @@ export const CATEGORIES: CategoryMeta[] = [
     title: '1+1 Üçgen Bungalov (Serinleme Havuzlu)',
     titleEn: '1+1 Triangle Bungalow (Cooling Pool)',
     subtitle: 'İkonik üçgen mimari — özel serinleme havuzu (ısıtmasız), jakuzi ve sauna',
-    totalCount: 2,
+    totalCount: 3,
     hasPool: true,
     poolNote: 'Serinleme havuzu (ısıtmasız) + sauna her mevsim açık',
   },
@@ -327,7 +327,7 @@ export const ROOMS: Room[] = [
     shortName: '1+1 Üçgen',
     tagline: 'Isıtmalı havuz + jakuzi + sauna, ikonik üçgen',
     category: 'ucgen-1-1',
-    count: 4,
+    count: 3,
     bedConfig: [
       '🛏️ Asma katta çift kişilik yatak',
       '🛋️ Ortak alanda çift kişilik çekyat',
@@ -335,9 +335,9 @@ export const ROOMS: Room[] = [
       '👪 Maksimum 5 kişi konaklayabilir',
     ],
     description:
-      'Tesisin en popüler yapılarından — özel ısıtmalı havuz (kışın 30-32°C aralığına ısıtılır), sauna ve ikonik üçgen tasarım. Tesisimizde 4 adet bulunur.',
+      'Tesisin en popüler yapılarından — özel ısıtmalı havuz (kışın 30-32°C aralığına ısıtılır), sauna ve ikonik üçgen tasarım. Tesisimizde 3 adet bulunur.',
     longDescription:
-      '1+1 Üçgen Bungalov’larımız tesisimizin en çok tercih edilen yapılarındandır ve toplam 4 adet bulunur. İkonik üçgen mimarisi ve sıcak ahşap dokularıyla doğanın içinde benzersiz bir atmosfer sunar. Bungalov içi özel ısıtmalı havuz, jakuzi, sauna ve havuz başı şezlong + çift kişilik yataklı salıncak ile yılın büyük bölümünde spa keyfi yaşarsınız. Havuz suyu ısıtma sistemiyle kış aylarında 30-32°C aralığına ısıtılır; yaz aylarında ısıtma kapalıdır. Don olaylarının yaşandığı aşırı soğuk günlerde ısıtma yapılamamaktadır. Asma katta çift kişilik yatak + ortak alanda çift kişilik çekyat ve tek kişilik çekyat ile maksimum 5 kişi konaklayabilir. Çiftler ve küçük aileler için ideal, hem fiyat hem konfor olarak avantajlı bir seçim.',
+      '1+1 Üçgen Bungalov’larımız tesisimizin en çok tercih edilen yapılarındandır ve toplam 3 adet bulunur. İkonik üçgen mimarisi ve sıcak ahşap dokularıyla doğanın içinde benzersiz bir atmosfer sunar. Bungalov içi özel ısıtmalı havuz, jakuzi, sauna ve havuz başı şezlong + çift kişilik yataklı salıncak ile yılın büyük bölümünde spa keyfi yaşarsınız. Havuz suyu ısıtma sistemiyle kış aylarında 30-32°C aralığına ısıtılır; yaz aylarında ısıtma kapalıdır. Don olaylarının yaşandığı aşırı soğuk günlerde ısıtma yapılamamaktadır. Asma katta çift kişilik yatak + ortak alanda çift kişilik çekyat ve tek kişilik çekyat ile maksimum 5 kişi konaklayabilir. Çiftler ve küçük aileler için ideal, hem fiyat hem konfor olarak avantajlı bir seçim.',
     specs: { area: 85, guests: 2, extraGuests: 3, bedrooms: 1, bathrooms: 1 },
     amenities: TRIANGLE_BUNGALOW_AMENITIES,
     images: [
@@ -356,7 +356,7 @@ export const ROOMS: Room[] = [
     shortName: '1+1 Üçgen (Serinleme)',
     tagline: 'Serinleme havuzu + jakuzi + sauna, ikonik üçgen',
     category: 'ucgen-1-1-serinleme',
-    count: 2,
+    count: 3,
     bedConfig: [
       '🛏️ Asma katta çift kişilik yatak',
       '🛋️ Ortak alanda çift kişilik çekyat',
@@ -364,9 +364,9 @@ export const ROOMS: Room[] = [
       '👪 Maksimum 5 kişi konaklayabilir',
     ],
     description:
-      'İkonik üçgen tasarım — özel serinleme havuzu (ısıtmasız), jakuzi ve sauna. Tesisimizde 2 adet bulunur.',
+      'İkonik üçgen tasarım — özel serinleme havuzu (ısıtmasız), jakuzi ve sauna. Tesisimizde 3 adet bulunur.',
     longDescription:
-      '1+1 Üçgen Bungalov’larımızdan Serinleme Havuzlu olanları tesisimizde toplam 2 adettir. İkonik üçgen mimarisi ve sıcak ahşap dokularıyla doğanın içinde benzersiz bir atmosfer sunar. Bungalov içi özel havuz ısıtmasızdır ve serinleme amaçlıdır; yaz aylarında serinleme keyfi için idealdir. Jakuzi ve sauna ise her mevsim kullanıma açıktır. Havuz başı şezlong ve çift kişilik yataklı salıncak ile bahçe keyfi yaşarsınız. Asma katta çift kişilik yatak + ortak alanda çift kişilik çekyat ve tek kişilik çekyat ile maksimum 5 kişi konaklayabilir. Çiftler ve küçük aileler için avantajlı fiyatlı bir seçim.',
+      '1+1 Üçgen Bungalov’larımızdan Serinleme Havuzlu olanları tesisimizde toplam 3 adettir. İkonik üçgen mimarisi ve sıcak ahşap dokularıyla doğanın içinde benzersiz bir atmosfer sunar. Bungalov içi özel havuz ısıtmasızdır ve serinleme amaçlıdır; yaz aylarında serinleme keyfi için idealdir. Jakuzi ve sauna ise her mevsim kullanıma açıktır. Havuz başı şezlong ve çift kişilik yataklı salıncak ile bahçe keyfi yaşarsınız. Asma katta çift kişilik yatak + ortak alanda çift kişilik çekyat ve tek kişilik çekyat ile maksimum 5 kişi konaklayabilir. Çiftler ve küçük aileler için avantajlı fiyatlı bir seçim.',
     specs: { area: 85, guests: 2, extraGuests: 3, bedrooms: 1, bathrooms: 1 },
     amenities: SERINLEME_TRIANGLE_AMENITIES,
     images: [
