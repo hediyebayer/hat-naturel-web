@@ -569,8 +569,8 @@ describe('hatoperasyon-client', () => {
         expect(mapBungalowToSlug('B1')).toBe('ucgen-1-1-serinleme');
       });
 
-      it('maps B5 to ucgen-1-1', () => {
-        expect(mapBungalowToSlug('B5')).toBe('ucgen-1-1');
+      it('maps B5 to ucgen-1-1-serinleme (ısıtmasız override)', () => {
+        expect(mapBungalowToSlug('B5')).toBe('ucgen-1-1-serinleme');
       });
 
       it('maps B9 to ucgen-1-1-serinleme (ısıtmasız override)', () => {
@@ -631,6 +631,14 @@ describe('hatoperasyon-client', () => {
         expect(mapBungalowToSlugWithCapacity('B1', 5)).toBe('ucgen-1-1-serinleme');
       });
 
+      it('maps B5 with capacity 5 to ucgen-1-1-serinleme', () => {
+        expect(mapBungalowToSlugWithCapacity('B5', 5)).toBe('ucgen-1-1-serinleme');
+      });
+
+      it('maps B5 with capacity 8 to ucgen-1-1-serinleme (override beats capacity)', () => {
+        expect(mapBungalowToSlugWithCapacity('B5', 8)).toBe('ucgen-1-1-serinleme');
+      });
+
       it('maps B1 with capacity 7 to ucgen-1-1-serinleme (override beats capacity)', () => {
         expect(mapBungalowToSlugWithCapacity('B1', 7)).toBe('ucgen-1-1-serinleme');
       });
@@ -649,26 +657,26 @@ describe('hatoperasyon-client', () => {
     });
 
     describe('Happy Path - Isıtmalı Üçgen Bungalovlar', () => {
-      it('maps B5 with capacity 5 to ucgen-1-1', () => {
-        expect(mapBungalowToSlugWithCapacity('B5', 5)).toBe('ucgen-1-1');
+      it('maps B6 with capacity 5 to ucgen-1-1', () => {
+        expect(mapBungalowToSlugWithCapacity('B6', 5)).toBe('ucgen-1-1');
       });
 
-      it('maps B5 with capacity 8 to ucgen-2-1', () => {
-        expect(mapBungalowToSlugWithCapacity('B5', 8)).toBe('ucgen-2-1');
+      it('maps B6 with capacity 8 to ucgen-2-1', () => {
+        expect(mapBungalowToSlugWithCapacity('B6', 8)).toBe('ucgen-2-1');
       });
     });
 
     describe('Edge Cases - Boundary capacity', () => {
       it('treats capacity 6 as ucgen-1-1 (< 7)', () => {
-        expect(mapBungalowToSlugWithCapacity('B5', 6)).toBe('ucgen-1-1');
+        expect(mapBungalowToSlugWithCapacity('B6', 6)).toBe('ucgen-1-1');
       });
 
       it('treats capacity 7 as ucgen-2-1 (>= 7)', () => {
-        expect(mapBungalowToSlugWithCapacity('B5', 7)).toBe('ucgen-2-1');
+        expect(mapBungalowToSlugWithCapacity('B6', 7)).toBe('ucgen-2-1');
       });
 
       it('handles capacity 0 as ucgen-1-1', () => {
-        expect(mapBungalowToSlugWithCapacity('B5', 0)).toBe('ucgen-1-1');
+        expect(mapBungalowToSlugWithCapacity('B6', 0)).toBe('ucgen-1-1');
       });
     });
 

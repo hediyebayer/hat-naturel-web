@@ -228,7 +228,7 @@ function isAvailabilityResponse(
  * Hatoperasyon bungalov ismini (B1, SK10, MOK11...) web slug'ına çevirir.
  *
  * Kural:
- * - B1, B9 → ucgen-1-1-serinleme (ısıtmasız 1+1 üçgen — isim override'ı kapasiteden önce gelir)
+ * - B1, B5, B9 → ucgen-1-1-serinleme (ısıtmasız 1+1 üçgenler — isim override'ı kapasiteden önce gelir)
  * - B2 → ucgen-2-1-serinleme (ısıtmasız 2+1 üçgen)
  * - Diğer B* → ucgen-1-1 veya ucgen-2-1 (kapasiteye göre çağıran ayırır)
  * - SK10 → sari (Sarı Köşk)
@@ -251,7 +251,7 @@ export function mapBungalowToSlug(bungalowName: string): string | null {
 
   // Isıtmasız (serinleme) üçgenler — isim override'ı /^B\d+$/ regex'inden ÖNCE
   // kontrol edilmeli; yoksa B2 kapasite 7 ile yanlışlıkla ucgen-2-1'e düşer.
-  if (name === 'B1' || name === 'B9') return 'ucgen-1-1-serinleme';
+  if (name === 'B1' || name === 'B5' || name === 'B9') return 'ucgen-1-1-serinleme';
   if (name === 'B2') return 'ucgen-2-1-serinleme';
 
   if (/^B\d+$/.test(name)) {
@@ -272,8 +272,9 @@ export function mapBungalowToSlugWithCapacity(
 ): string | null {
   const name = bungalowName.toUpperCase().trim();
 
-  // Isım override'ı kapasiteden önce gelir (B2 kapasite 7 olsa bile serinleme 2+1'dir)
-  if (name === 'B1' || name === 'B9') return 'ucgen-1-1-serinleme';
+  // Isım override'ı kapasiteden önce gelir (B5/B9 kapasite 7-8 olsa bile serinleme 1+1'dir;
+  // B2 kapasite 7 olsa bile serinleme 2+1'dir)
+  if (name === 'B1' || name === 'B5' || name === 'B9') return 'ucgen-1-1-serinleme';
   if (name === 'B2') return 'ucgen-2-1-serinleme';
 
   if (/^B\d+$/.test(name)) {
